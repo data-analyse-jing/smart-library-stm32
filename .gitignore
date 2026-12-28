@@ -1,0 +1,10 @@
+# 编译产物
+Debug/
+.settings/
+
+# IDE 调试配置
+*.launch
+
+# 系统文件
+Thumbs.db
+Desktop.ini
